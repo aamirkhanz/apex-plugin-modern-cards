@@ -10,7 +10,7 @@
 |---|---|
 | **Type** | Template component plug-in |
 | **Internal name** | `COM.TECHREVX.MODERN_CARDS` |
-| **Version** | 2.2 |
+| **Version** | 2.3 |
 | **Requires** | Oracle APEX 26.2 or later |
 | **License** | MIT |
 
@@ -172,4 +172,4 @@ MIT, see [LICENSE](LICENSE).
 
 ## More plug-ins
 
-Documentation, updates and more plug-ins for Oracle APEX by [TechRevX](https://www.techrevx.com).
+Documentation, updates, more plug-ins and UI kits for Oracle APEX by [Aamir Sohail](https://github.com/aamirkhanz).

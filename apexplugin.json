@@ -1,12 +1,11 @@
 {
   "name": "Modern Cards",
-  "version": "2.2",
+  "version": "2.3",
   "description": "<p>15 card designs in one template component, for report regions and single cards.</p><p>Travel Inset / Travel Overlay: photo cards with price and code meta row, call to action and favorite button. Stat: dashboard metric with a floating accent icon tile, value, trend and footer. Glass: frosted card over a soft color mesh.</p><p>Live demo: sign in as demo with the password Demo.</p><p>Requires Oracle APEX 26.2 or later.</p>",
   "keywords": [
     "oracle",
     "apex",
     "plugin",
-    "techrevx",
     "cards",
     "template component",
     "dashboard",
@@ -22,9 +21,9 @@
   },
   "license": "MIT",
   "author": {
-    "name": "TechRevX",
+    "name": "Aamir Sohail",
     "email": "aamir_sohail@live.com",
-    "url": "https://www.techrevx.com"
+    "url": "https://github.com/aamirkhanz"
   },
   "repository": {
     "type": "git",

@@ -28,12 +28,12 @@ wwv_flow_imp.import_begin (
 end;
 /
  
-prompt APPLICATION 100 - Apex Plug-ins
+prompt APPLICATION 100 - UI Kits and Plugins
 --
 -- Application Export:
 --   Application:     100
---   Name:            Apex Plug-ins
---   Date and Time:   07:03 Friday October 30, 2026
+--   Name:            UI Kits and Plugins
+--   Date and Time:   18:22 Thursday December 3, 2026
 --   Exported By:     AAMIRKHANZ
 --   Flashback:       0
 --   Export Type:     Component Export
@@ -125,11 +125,11 @@ wwv_flow_imp_shared.create_plugin(
 'Actions: Full Card Link, Primary Actions and Secondary Actions (button or menu).',
 'JavaScript: akCards.toggle(element) toggles an action on/off and swaps an outlined icon (fa-heart-o) for the filled one.',
 '',
-'Documentation, updates and more plugins: https://www.techrevx.com'))
-,p_version_identifier=>'2.2'
-,p_about_url=>'https://www.techrevx.com'
+'By Aamir Sohail. Documentation and updates: https://github.com/aamirkhanz/apex-plugin-modern-cards'))
+,p_version_identifier=>'2.3'
+,p_about_url=>'https://github.com/aamirkhanz/apex-plugin-modern-cards'
 ,p_plugin_comment=>'All markup uses custom ak-Card classes. Styles in modern-cards.css, helpers in modern-cards.js (plugin files). The internal name is COM.TECHREVX.MODERN_CARDS since 2.1.'
-,p_files_version=>2461344070252
+,p_files_version=>2461378181554
 );
 wwv_flow_imp_shared.create_plugin_attr_group(
  p_id=>wwv_flow_imp.id(5633589020666057)
